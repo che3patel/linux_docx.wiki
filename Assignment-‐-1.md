@@ -98,3 +98,7 @@ Syntax - cp -r che3 patel
 Syntax - rmdir empty-temp
 
 ![Screenshot 2025-09-22 1 13 2](https://github.com/user-attachments/assets/3e8be7c0-ca6a-49f8-98f2-7a51f43caff8)
+
+# 14) Redirect the output of calendar 2025 to keeping all previous contain of the file
+
+Syntax - 
