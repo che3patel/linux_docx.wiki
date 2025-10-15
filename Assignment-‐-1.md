@@ -28,9 +28,8 @@ To check it command is “ls -rtl” (created directory will be at bottom).
 [Screenshot 2025-09-22 create directory-2](https://github.com/user-attachments/assets/09215a10-fcc6-400a-aaa0-b765e12c3cbb)
 
 # 5) Create a directory along with sub directory( Parent Directory : sub directory  <sha>)
-syntax - mkdir che3/patel
+Syntax - mkdir che3/patel
 ![Screenshot 2025-09-22 create directory-0](https://github.com/user-attachments/assets/0a918265-da9c-4b06-b62b-aa04ad3bd72a)
-
 ![Screenshot 2025-09-22 create directory along with subdirectory](https://github.com/user-attachments/assets/94cdb2e6-9bf1-412e-8534-65e6bf168ba4)
 
 # 6) Long list all directory and files with hidden directory & files
