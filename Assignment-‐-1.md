@@ -25,7 +25,7 @@ Syntax - mkdir che3
 
 To check it command is “ls -rtl” (created directory will be at bottom).
 
-![Screenshot 2025-09-22 create directory-2](https://github.com/user-attachments/assets/09215a10-fcc6-400a-aaa0-b765e12c3cbb)
+[Screenshot 2025-09-22 create directory-2](https://github.com/user-attachments/assets/09215a10-fcc6-400a-aaa0-b765e12c3cbb)
 
 # 5) Create a directory along with sub directory( Parent Directory : sub directory  <sha>)
 syntax - mkdir che3/patel
