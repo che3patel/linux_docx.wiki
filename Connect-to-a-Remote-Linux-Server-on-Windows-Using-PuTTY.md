@@ -2,12 +2,15 @@ How to Connect to a Remote Linux Server on Windows Using PuTTY
 
 ## 🔹 Step 1: Download and Install PuTTY
 
-Search Putty in a browser.
-```
-https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+What is Putty?
 
-```
-Click on [PuTTY Official Website](https://www.putty.org/)
+PuTTY is a free tool to connect Windows to Linux servers via SSH.
+
+<img width="263" height="210" alt="image" src="https://github.com/user-attachments/assets/cb088cdc-1940-44ca-a082-e98ead8d1277" />
+
+
+Search Putty in a browser. or
+Click on [PuTTY Official Website](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 to Download Putty. it will open Download page.
 
 <img width="1374" height="774" alt="image" src="https://github.com/user-attachments/assets/22888fb0-9c86-4f20-b0d2-513e92e4c67c" />
