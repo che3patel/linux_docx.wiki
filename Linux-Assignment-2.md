@@ -109,7 +109,7 @@ here log is a directory not a file. instead i use command over final.txt file to
 # 16. Display only the number of lines in /etc/services.
 ```
 wc -l /etc/services
-
+```
 <img width="820" height="476" alt="image" src="https://github.com/user-attachments/assets/97c9b7c5-3956-4e7b-8271-67a06c81771b" />
 
 
