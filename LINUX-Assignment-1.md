@@ -1,14 +1,16 @@
 
 # 1. Create a github page to show how to create github account and create wiki document.
 
-[[Create a Github Account](https://github.com/che3patel/linux_docx/wiki/1.--How-to-create-a-Github-Account)]
+[Create a Github Account](https://github.com/che3patel/linux_docx/wiki/1.--How-to-create-a-Github-Account)
 
 # 2. Connect with putty to login cloud server.
 
 [Connect with Putty](https://github.com/che3patel/linux_docx/wiki/2.-Connect-to-a-Remote-Linux-Server-on-Windows-Using-PuTTY)
 
 # 3. Which command will display your current working directory?
-
+```
+pwd
+```
 # 4. List all files and directories, including hidden ones, in your current directory in a
 detailed format.
 
