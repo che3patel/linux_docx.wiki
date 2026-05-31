@@ -7,7 +7,8 @@ Search Putty in a browser.
 https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
 ```
-Click on above link to Download Putty. it will open Download page.
+Click on [PuTTY Official Website](https://www.putty.org/)
+to Download Putty. it will open Download page.
 
 <img width="1374" height="774" alt="image" src="https://github.com/user-attachments/assets/22888fb0-9c86-4f20-b0d2-513e92e4c67c" />
 
