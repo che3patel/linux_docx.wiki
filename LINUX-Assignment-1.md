@@ -2,7 +2,7 @@
 # 1. Create a github page to show how to create guthub account and create wiki
 document
 
-[create a Github Page](https://github.com/che3patel/linux_docx/wiki/1.--How-to-create-a-Github-Account)
+[[Create a Github Account](https://github.com/che3patel/linux_docx/wiki/1.--How-to-create-a-Github-Account)]
 
 # 2. Connect with putty to login cloud server
 
