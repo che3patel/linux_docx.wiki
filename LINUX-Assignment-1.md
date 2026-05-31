@@ -43,7 +43,7 @@ cd /home/chetan/project_files
 ```
 ```
 touch report1.txt report2.txt report3.txt
-
+```
 <img width="821" height="492" alt="image" src="https://github.com/user-attachments/assets/95c1e169-d702-45f8-aa8f-d8b3440d1813" />
 
 or we can create each file with below command:
