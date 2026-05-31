@@ -8,13 +8,14 @@
 [Connect with Putty](https://github.com/che3patel/linux_docx/wiki/2.-Connect-to-a-Remote-Linux-Server-on-Windows-Using-PuTTY)
 
 # 3. Which command will display your current working directory?
+```pwd``` stands for present working directory.
+
 ```
 pwd
 ```
 <img width="817" height="514" alt="image" src="https://github.com/user-attachments/assets/d5f83745-c376-4479-b40e-da660fa32d39" />
 
-# 4. List all files and directories, including hidden ones, in your current directory in a
-detailed format.
+# 4. List all files and directories, including hidden ones, in your current directory in a detailed format.
 ```
 ls -al
 ```
@@ -29,6 +30,8 @@ mkdir /home/chetan/project_files
 
 
 # 6. Change your current working directory to /etc and verify it.
+```cd``` stands for change directory.
+
 ```
 cd /etc
 ```
@@ -36,11 +39,15 @@ cd /etc
 
 
 
-# 7. Create three empty files named report1.txt, report2.txt, and report3.txt in the
-project_files directory.
+# 7. Create three empty files named report1.txt, report2.txt, and report3.txt in the project_files directory.
+
+first change directory to project_files location.
+
 ```
 cd /home/chetan/project_files
 ```
+then create 3 empty files.
+
 ```
 touch report1.txt report2.txt report3.txt
 ```
@@ -48,13 +55,12 @@ touch report1.txt report2.txt report3.txt
 
 or we can create each file with below command:
 ```
-touch /home/chetan/project_files/report1.txttouch
+touch /home/chetan/project_files/report1.txt
 ```
 
 <img width="1002" height="557" alt="image" src="https://github.com/user-attachments/assets/6cddab48-1d4a-4b16-802d-994658e09da9" />
 
-# 8. Use the cat command to create a new file named notes.txt and add some text
-content to it.
+# 8. Use the cat command to create a new file named notes.txt and add some text content to it.
 ```
 cat > notes.txt
 ```
