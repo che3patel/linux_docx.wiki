@@ -114,24 +114,42 @@ wc -l /etc/services
 
 
 # 17. Find all lines containing the word “error” inside /var/log.
-```
-grep error -R /var/log
-```
-<img width="822" height="503" alt="image" src="https://github.com/user-attachments/assets/7d02baf4-4058-44f6-b1af-545b2fceb390" />
+
+/var/log is a directory.
+<img width="819" height="449" alt="image" src="https://github.com/user-attachments/assets/2504c666-9ff7-4c04-adb1-5b55ea8b37f2" />
 
 
 
 
 # 18. Search recursively for the keyword “error” inside /var/log.
+```
+grep error -R /var/log
+```
 
 <img width="822" height="503" alt="image" src="https://github.com/user-attachments/assets/b3fa2062-3594-46c0-90f8-cf697c7a758a" />
 
 
 
-# 19. Count how many times the word “failed” appears in auth.log.
-# 20. Copy a file named part1.txt from home location to /backup /.
-# 21. Copy an entire directory /scripts (including its contents) to /backup/scripts/.
+# 19. Count how many times the word “failed” appears in auth.log. (not a directory)
+# 20. Copy a file named part1.txt from home location to /backup /. (not a directory)
+# 21. Copy an entire directory /scripts (including its contents) to /backup/scripts/.  (not a directory).
 # 22. Rename the file part1.txt to data_old.txt.
-# 23. Move all .txt files from home directory tohome directory/backup.
+```
+mv part1.txt old.txt
+```
+<img width="823" height="519" alt="image" src="https://github.com/user-attachments/assets/26551b8a-89c1-469b-9128-e8f929f5b5f4" />
+
+# 23. Move all .txt files from home directory to home directory/backup.
+```
+mv /home/chetan/*.txt /home/chetan/backup/
+```
 # 24. Display the full calendar for the year 2026.
+```cal``` command to display calendar.
+<img width="1004" height="564" alt="image" src="https://github.com/user-attachments/assets/918b9c09-cb85-45a7-b170-c03716ee15d4" />
+
+
 # 25. Show the calendar for the current month along with the previous and next month.
+``` cal -3 ```
+<img width="820" height="456" alt="image" src="https://github.com/user-attachments/assets/77f731ee-35cc-4adc-bae1-5beff92f2704" />
+
+
