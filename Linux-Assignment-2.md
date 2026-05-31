@@ -149,7 +149,10 @@ mv /home/chetan/*.txt /home/chetan/backup/
 
 
 # 25. Show the calendar for the current month along with the previous and next month.
-``` cal -3 ```
+```
+ cal -3 
+```
+
 <img width="820" height="456" alt="image" src="https://github.com/user-attachments/assets/77f731ee-35cc-4adc-bae1-5beff92f2704" />
 
 
