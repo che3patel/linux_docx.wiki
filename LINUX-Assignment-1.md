@@ -65,7 +65,7 @@ touch /home/chetan/project_files/report1.txt
 cat > notes.txt
 ```
 <img width="1001" height="561" alt="image" src="https://github.com/user-attachments/assets/bcd2f170-4788-47ef-8014-7d81b9a9eacc" />
-```NOTE```: ```ctrl+D``` to exit write mode.
+NOTE: ```ctrl+D``` to exit write mode.
 
 # 9. Display the calendar for the year 2026.
 ```cal``` command to display calendar.
