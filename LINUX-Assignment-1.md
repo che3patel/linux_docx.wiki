@@ -59,10 +59,10 @@ content to it.
 cat > notes.txt
 ```
 <img width="1001" height="561" alt="image" src="https://github.com/user-attachments/assets/bcd2f170-4788-47ef-8014-7d81b9a9eacc" />
-**NOTE**: **ctrl+D** to exit write mode.
+```NOTE```: ```ctrl+D``` to exit write mode.
 
 # 9. Display the calendar for the year 2026.
-```**cal **``` command to display calendar.
+```cal``` command to display calendar.
 <img width="1004" height="564" alt="image" src="https://github.com/user-attachments/assets/918b9c09-cb85-45a7-b170-c03716ee15d4" />
 
 
@@ -78,7 +78,7 @@ cal 10 2025
 
 
 # 12. Find out the username of the currently logged-in user.
-'''whoami``` command gives the current username.
+```whoami``` command gives the current username.
 <img width="1003" height="534" alt="image" src="https://github.com/user-attachments/assets/f85f8ceb-0a38-4e6b-bfbb-39b549dd7247" />
 
 # 13. Create a nested directory structure home location/training/linux/commands in a
