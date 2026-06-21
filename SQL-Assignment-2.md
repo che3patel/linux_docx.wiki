@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Linux SQL DBA Assignment – Aggregate Functions &amp; Grouping (EMPLOYEES Table)</h1><h2>Objective</h2><p>Practice SQL aggregate functions and grouping concepts using the <code inline="">EMPLOYEES</code> table:</p><ul><li><p>Aggregate Functions (<code inline="">COUNT</code>, <code inline="">AVG</code>, <code inline="">MAX</code>, <code inline="">MIN</code>, <code inline="">SUM</code>)</p></li><li><p>Grouping using <code inline="">GROUP BY</code></p></li><li><p>Filtering grouped data using <code inline="">HAVING</code></p></li><li><p>Date functions</p></li><li><p>Data analysis queries</p></li></ul><hr><h1>Question 1: Count the total number of employees</h1><h2>Objective</h2><p>Find the total employee records present in the table.</p><h2>Query</h2><pre><code class="language-sql">SELECT COUNT(*) AS Total_Employees
+<hr><h1>Question 1: Count the total number of employees</h1><h2>Objective</h2><p>Find the total employee records present in the table.</p><h2>Query</h2><pre><code class="language-sql">SELECT COUNT(*) AS Total_Employees
 FROM employees;
 </code></pre><h2>Explanation</h2><ul><li><p><code inline="">COUNT(*)</code> counts all rows in the table.</p></li><li><p><code inline="">AS</code> provides an alias name.</p></li></ul><h2>Notes</h2><ul><li><p><code inline="">COUNT(*)</code> includes all rows including NULL values.</p></li></ul><hr><h1>Question 2: Get the average salary of all employees</h1><h2>Objective</h2><p>Calculate average salary of employees.</p><h2>Query</h2><pre><code class="language-sql">SELECT AVG(salary) AS Average_Salary
 FROM employees;
@@ -78,19 +78,4 @@ COUNT(*) AS Employee_Count
 FROM employees
 GROUP BY SUBSTR(last_name,1,1)
 ORDER BY Initial;
-</code></pre><h2>Explanation</h2><ul><li><p><code inline="">SUBSTR()</code> extracts first character.</p></li><li><p>Groups employees by initials.</p></li></ul><hr><h1>Important Notes</h1>
-Function | Purpose
--- | --
-COUNT() | Counts records
-SUM() | Total values
-AVG() | Average values
-MAX() | Maximum value
-MIN() | Minimum value
-GROUP BY | Creates groups
-HAVING | Filters grouped records
-EXTRACT() | Extract date parts
-SUBSTR() | Extract characters
-
-<hr><h1>Interview Tips</h1><ul><li><p><code inline="">WHERE</code> works before grouping.</p></li><li><p><code inline="">HAVING</code> works after grouping.</p></li><li><p>Aggregate functions ignore NULL values except <code inline="">COUNT(*)</code>.</p></li><li><p><code inline="">DISTINCT</code> removes duplicate values.</p></li><li><p><code inline="">GROUP BY</code> is commonly used in reporting and DBA tasks.</p></li></ul></body></html><!--EndFragment-->
-</body>
-</html>
+</code></pre><h2>Explanation</h2><ul><li><p><code inline="">SUBSTR()</code> extracts first character.</p></li><li><p>Groups employees by initials.</p></li></ul><hr>
