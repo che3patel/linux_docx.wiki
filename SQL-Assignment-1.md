@@ -72,15 +72,4 @@ WHERE commission_pct IS NOT NULL;
 FROM employees
 WHERE commission_pct IS NULL;
 </code></pre><h3>Explanation</h3><ul><li><p>Displays employees without commission.</p></li></ul><hr><h1>Important Notes</h1>
-Operator | Purpose
--- | --
-= | Equal
-> | Greater than
-< | Less than
-LIKE | Pattern matching
-% | Multiple characters
-IS NULL | Checks empty values
-IS NOT NULL | Checks non-empty values
-BETWEEN | Range search
-AND | Both conditions true
-OR | Any condition true
+
