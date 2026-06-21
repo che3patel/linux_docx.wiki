@@ -71,5 +71,4 @@ WHERE commission_pct IS NOT NULL;
 </code></pre><h3>Explanation</h3><ul><li><p>Displays first names of employees receiving commission.</p></li></ul><hr><h1>Question 20: List employees who don't receive a commission</h1><h3>Query</h3><pre><code class="language-sql">SELECT *
 FROM employees
 WHERE commission_pct IS NULL;
-</code></pre><h3>Explanation</h3><ul><li><p>Displays employees without commission.</p></li></ul><hr><h1>Important Notes</h1>
-
+</code></pre><h3>Explanation</h3><ul><li><p>Displays employees without commission.</p></li></ul><hr>
