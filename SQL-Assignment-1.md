@@ -84,7 +84,3 @@ IS NOT NULL | Checks non-empty values
 BETWEEN | Range search
 AND | Both conditions true
 OR | Any condition true
-
-<hr><h1>Summary</h1><p>This assignment covers:</p><ul><li><p>Basic SELECT statements</p></li><li><p>Filtering data</p></li><li><p>NULL handling</p></li><li><p>Pattern matching</p></li><li><p>Arithmetic calculations</p></li><li><p>Alias usage</p></li><li><p>Logical operators</p></li></ul><p>These commands are commonly used in SQL DBA daily tasks and interviews.</p></body></html><!--EndFragment-->
-</body>
-</html>
