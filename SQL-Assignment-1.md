@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Linux SQL DBA Assignment - SQL Queries (EMPLOYEES Table)</h1><h2>Objective</h2><p>Practice basic SQL operations using the <code inline="">EMPLOYEES</code> table:</p><ul><li><p>Data retrieval using <code inline="">SELECT</code></p></li><li><p>Filtering records using <code inline="">WHERE</code></p></li><li><p>Pattern matching using <code inline="">LIKE</code></p></li><li><p>Working with <code inline="">NULL</code></p></li><li><p>Using arithmetic expressions</p></li><li><p>Using aliases</p></li></ul><hr><h1>Question 1: Select all columns from the EMPLOYEES table</h1><h3>Query</h3><pre><code class="language-sql">SELECT *
+<hr><h1>Question 1: Select all columns from the EMPLOYEES table</h1><h3>Query</h3><pre><code class="language-sql">SELECT *
 FROM employees;
 </code></pre><h3>Explanation</h3><ul><li><p><code inline="">*</code> selects all columns from the table.</p></li></ul><hr><h1>Question 2: Retrieve the first and last names of all employees</h1><h3>Query</h3><pre><code class="language-sql">SELECT first_name, last_name
 FROM employees;
